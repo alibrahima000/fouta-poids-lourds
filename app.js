@@ -76,7 +76,6 @@ function renderProducts(items) {
                 <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="color:var(--text-muted); margin-bottom:1rem;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
                 <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">Catalogue réservé aux membres</h3>
                 <p style="color: var(--text-muted); margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">Inscrivez-vous gratuitement pour accéder à notre catalogue complet de plus de 5000 pièces et demander des devis instantanés.</p>
-                <a href="inscription.html" style="display:inline-block; padding: 14px 28px; background: var(--accent); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: all 0.3s;">Créer mon compte</a>
             </div>
         `;
         return;
