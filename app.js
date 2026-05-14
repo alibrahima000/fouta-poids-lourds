@@ -25,6 +25,7 @@ const sendEmailBtn = document.getElementById('send-email');
 const heroCtaBtn = document.getElementById('hero-cta-btn');
 const navSignupLink = document.getElementById('nav-signup-link');
 const navLogoutBtn = document.getElementById('nav-logout-btn');
+const authButtons = document.getElementById('auth-buttons');
 const searchBarContainer = document.querySelector('.search-bar');
 
 const mainNavbar = document.getElementById('main-navbar');
@@ -38,12 +39,14 @@ if (isLoggedIn) {
     if(mainNavbar) mainNavbar.style.display = 'flex';
     if(navSignupLink) navSignupLink.style.display = 'none';
     if(navLogoutBtn) navLogoutBtn.style.display = 'block';
+    if(authButtons) authButtons.style.display = 'none';
     if(searchBarContainer) searchBarContainer.style.display = 'block';
     
     // Adjust hero padding if navbar is visible
     if(heroSection) heroSection.style.paddingTop = '120px';
 } else {
-    if(mainNavbar) mainNavbar.style.display = 'none';
+    if(mainNavbar) mainNavbar.style.display = 'flex';
+    if(authButtons) authButtons.style.display = 'flex';
     if(heroSection) heroSection.style.paddingTop = '60px';
 }
 
